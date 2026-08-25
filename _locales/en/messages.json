@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Bulk Unsubscribe for Gmail"
+  },
+  "appDesc": {
+    "message": "Unsubscribe from many Gmail mailing lists at once. You pick what goes; the lists you keep are never touched."
+  },
+  "launcher": {
+    "message": "Manage subscriptions"
+  },
+  "panelTitle": {
+    "message": "Bulk unsubscribe"
+  },
+  "countLabel": {
+    "message": "$count$ subscriptions",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Refresh list"
+  },
+  "close": {
+    "message": "Close"
+  },
+  "selectAll": {
+    "message": "Select all"
+  },
+  "clearSel": {
+    "message": "Clear"
+  },
+  "delayLabel": {
+    "message": "delay"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "keep"
+  },
+  "kept": {
+    "message": "protected"
+  },
+  "keepTitle": {
+    "message": "Never unsubscribe from this sender"
+  },
+  "startN": {
+    "message": "Unsubscribe from $count$ selected",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Unsubscribe from selected"
+  },
+  "emptyTitle": {
+    "message": "No subscriptions found."
+  },
+  "emptyHint": {
+    "message": "Open the Subscriptions page in Gmail, then press ⟳."
+  },
+  "unknownSender": {
+    "message": "(unnamed sender)"
+  },
+  "overlayTitle": {
+    "message": "Unsubscribing…"
+  },
+  "overlayHint": {
+    "message": "Keep this tab in the foreground."
+  },
+  "overlayCancel": {
+    "message": "Cancel"
+  },
+  "overlayCancelling": {
+    "message": "Cancelling…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — unsubscribed",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — confirmation dialog did not open, skipped",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — row not found, skipped",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Done — $ok$ succeeded, $skipped$ skipped.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Cancelled — $ok$ unsubscribed.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Nothing selected."
+  },
+  "credit": {
+    "message": "Made by imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Scans the lists in Gmail's subscription manager and unsubscribes from the ones you pick."
+  },
+  "popupStep1": {
+    "message": "Open the Subscriptions page in Gmail"
+  },
+  "popupStep2": {
+    "message": "Open the panel with the button below"
+  },
+  "popupStep3": {
+    "message": "Tick the ones you want gone"
+  },
+  "popupStep4": {
+    "message": "Press Unsubscribe from selected"
+  },
+  "popupOpen": {
+    "message": "Open my subscriptions"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail opened in a new tab — open the panel once it loads."
+  },
+  "popupFound": {
+    "message": "$count$ subscriptions found. Panel is open.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "The page is not ready — reload the tab and try again."
+  }
+}

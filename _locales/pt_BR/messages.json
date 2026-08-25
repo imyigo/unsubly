@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Cancelar inscrições em massa"
+  },
+  "appDesc": {
+    "message": "Cancele a inscrição em várias listas do Gmail de uma vez. Você escolhe o que sai; as listas protegidas não são tocadas."
+  },
+  "launcher": {
+    "message": "Gerenciar inscrições"
+  },
+  "panelTitle": {
+    "message": "Cancelamento em massa"
+  },
+  "countLabel": {
+    "message": "$count$ inscrições",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Atualizar lista"
+  },
+  "close": {
+    "message": "Fechar"
+  },
+  "selectAll": {
+    "message": "Selecionar tudo"
+  },
+  "clearSel": {
+    "message": "Limpar"
+  },
+  "delayLabel": {
+    "message": "espera"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "manter"
+  },
+  "kept": {
+    "message": "protegida"
+  },
+  "keepTitle": {
+    "message": "Nunca cancelar este remetente"
+  },
+  "startN": {
+    "message": "Cancelar $count$ selecionadas",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Cancelar selecionadas"
+  },
+  "emptyTitle": {
+    "message": "Nenhuma inscrição encontrada."
+  },
+  "emptyHint": {
+    "message": "Abra a página Inscrições no Gmail e pressione ⟳."
+  },
+  "unknownSender": {
+    "message": "(remetente sem nome)"
+  },
+  "overlayTitle": {
+    "message": "Cancelando inscrições…"
+  },
+  "overlayHint": {
+    "message": "Mantenha esta aba em primeiro plano."
+  },
+  "overlayCancel": {
+    "message": "Cancelar"
+  },
+  "overlayCancelling": {
+    "message": "Cancelando…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — inscrição cancelada",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — a janela de confirmação não abriu, ignorado",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — linha não encontrada, ignorado",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Concluído — $ok$ com sucesso, $skipped$ ignoradas.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Cancelado — $ok$ inscrições canceladas.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Nada selecionado."
+  },
+  "credit": {
+    "message": "Feito por imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Verifica as listas no gerenciador de inscrições do Gmail e cancela as que você escolher."
+  },
+  "popupStep1": {
+    "message": "Abra a página Inscrições no Gmail"
+  },
+  "popupStep2": {
+    "message": "Abra o painel com o botão abaixo"
+  },
+  "popupStep3": {
+    "message": "Marque as que devem sair"
+  },
+  "popupStep4": {
+    "message": "Pressione Cancelar selecionadas"
+  },
+  "popupOpen": {
+    "message": "Abrir minhas inscrições"
+  },
+  "popupOpenedNew": {
+    "message": "O Gmail abriu em uma nova aba — abra o painel quando carregar."
+  },
+  "popupFound": {
+    "message": "$count$ inscrições encontradas. Painel aberto.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "A página não está pronta — recarregue a aba e tente de novo."
+  }
+}

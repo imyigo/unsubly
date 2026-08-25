@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Masowe wypisywanie z list w Gmailu"
+  },
+  "appDesc": {
+    "message": "Wypisz się z wielu list mailingowych Gmaila naraz. Ty wybierasz, co znika; chronione listy pozostają nietknięte."
+  },
+  "launcher": {
+    "message": "Zarządzaj subskrypcjami"
+  },
+  "panelTitle": {
+    "message": "Masowe wypisywanie"
+  },
+  "countLabel": {
+    "message": "Subskrypcje: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Odśwież listę"
+  },
+  "close": {
+    "message": "Zamknij"
+  },
+  "selectAll": {
+    "message": "Zaznacz wszystko"
+  },
+  "clearSel": {
+    "message": "Wyczyść"
+  },
+  "delayLabel": {
+    "message": "odstęp"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "zachowaj"
+  },
+  "kept": {
+    "message": "chroniona"
+  },
+  "keepTitle": {
+    "message": "Nigdy nie wypisuj tego nadawcy"
+  },
+  "startN": {
+    "message": "Wypisz zaznaczone ($count$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Wypisz zaznaczone"
+  },
+  "emptyTitle": {
+    "message": "Nie znaleziono subskrypcji."
+  },
+  "emptyHint": {
+    "message": "Otwórz w Gmailu stronę Subskrypcje i naciśnij ⟳."
+  },
+  "unknownSender": {
+    "message": "(nadawca bez nazwy)"
+  },
+  "overlayTitle": {
+    "message": "Trwa wypisywanie…"
+  },
+  "overlayHint": {
+    "message": "Zostaw tę kartę na pierwszym planie."
+  },
+  "overlayCancel": {
+    "message": "Anuluj"
+  },
+  "overlayCancelling": {
+    "message": "Anulowanie…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — wypisano",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — okno potwierdzenia się nie pojawiło, pominięto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — nie znaleziono wiersza, pominięto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Gotowe — udane: $ok$, pominięte: $skipped$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Anulowano — wypisano: $ok$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Nic nie zaznaczono."
+  },
+  "credit": {
+    "message": "Wykonane przez imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Skanuje listy w menedżerze subskrypcji Gmaila i wypisuje Cię z wybranych."
+  },
+  "popupStep1": {
+    "message": "Otwórz w Gmailu stronę Subskrypcje"
+  },
+  "popupStep2": {
+    "message": "Otwórz panel przyciskiem poniżej"
+  },
+  "popupStep3": {
+    "message": "Zaznacz te, które mają zniknąć"
+  },
+  "popupStep4": {
+    "message": "Naciśnij Wypisz zaznaczone"
+  },
+  "popupOpen": {
+    "message": "Otwórz moje subskrypcje"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail otwarto w nowej karcie — otwórz panel po załadowaniu."
+  },
+  "popupFound": {
+    "message": "Znaleziono subskrypcje: $count$. Panel jest otwarty.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "Strona nie jest gotowa — odśwież kartę i spróbuj ponownie."
+  }
+}

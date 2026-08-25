@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Gmail のメール配信を一括解除"
+  },
+  "appDesc": {
+    "message": "Gmail のメーリングリストをまとめて配信停止できます。残すリストはあなたが選び、保護したものには一切触れません。"
+  },
+  "launcher": {
+    "message": "配信リストを管理"
+  },
+  "panelTitle": {
+    "message": "一括配信停止"
+  },
+  "countLabel": {
+    "message": "$count$ 件の登録",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "リストを更新"
+  },
+  "close": {
+    "message": "閉じる"
+  },
+  "selectAll": {
+    "message": "すべて選択"
+  },
+  "clearSel": {
+    "message": "クリア"
+  },
+  "delayLabel": {
+    "message": "待機"
+  },
+  "msUnit": {
+    "message": "ミリ秒"
+  },
+  "keep": {
+    "message": "残す"
+  },
+  "kept": {
+    "message": "保護中"
+  },
+  "keepTitle": {
+    "message": "この送信者は絶対に解除しない"
+  },
+  "startN": {
+    "message": "選択した $count$ 件を解除",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "選択した項目を解除"
+  },
+  "emptyTitle": {
+    "message": "登録が見つかりません。"
+  },
+  "emptyHint": {
+    "message": "Gmail の「登録」ページを開いて ⟳ を押してください。"
+  },
+  "unknownSender": {
+    "message": "(名前のない送信者)"
+  },
+  "overlayTitle": {
+    "message": "配信停止を実行中…"
+  },
+  "overlayHint": {
+    "message": "このタブを前面に表示したままにしてください。"
+  },
+  "overlayCancel": {
+    "message": "キャンセル"
+  },
+  "overlayCancelling": {
+    "message": "キャンセル中…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — 配信停止しました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — 確認ダイアログが開かず、スキップしました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — 行が見つからず、スキップしました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "完了 — 成功 $ok$ 件、スキップ $skipped$ 件。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "キャンセルしました — $ok$ 件を解除済み。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "選択されていません。"
+  },
+  "credit": {
+    "message": "制作: imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Gmail の登録マネージャーのリストを読み取り、選んだものを配信停止します。"
+  },
+  "popupStep1": {
+    "message": "Gmail で「登録」ページを開く"
+  },
+  "popupStep2": {
+    "message": "下のボタンでパネルを開く"
+  },
+  "popupStep3": {
+    "message": "解除したいものにチェックを入れる"
+  },
+  "popupStep4": {
+    "message": "「選択した項目を解除」を押す"
+  },
+  "popupOpen": {
+    "message": "登録リストを開く"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail を新しいタブで開きました — 読み込み後にパネルを開いてください。"
+  },
+  "popupFound": {
+    "message": "$count$ 件の登録が見つかりました。パネルを開いています。",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "ページの準備ができていません — タブを再読み込みしてお試しください。"
+  }
+}

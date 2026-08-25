@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Bajas masivas en Gmail"
+  },
+  "appDesc": {
+    "message": "Cancela muchas listas de correo de Gmail de una vez. Tú eliges qué se va; las listas que proteges no se tocan."
+  },
+  "launcher": {
+    "message": "Gestionar suscripciones"
+  },
+  "panelTitle": {
+    "message": "Baja en bloque"
+  },
+  "countLabel": {
+    "message": "$count$ suscripciones",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Actualizar lista"
+  },
+  "close": {
+    "message": "Cerrar"
+  },
+  "selectAll": {
+    "message": "Seleccionar todo"
+  },
+  "clearSel": {
+    "message": "Limpiar"
+  },
+  "delayLabel": {
+    "message": "espera"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "conservar"
+  },
+  "kept": {
+    "message": "protegida"
+  },
+  "keepTitle": {
+    "message": "No cancelar nunca este remitente"
+  },
+  "startN": {
+    "message": "Cancelar $count$ seleccionadas",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Cancelar seleccionadas"
+  },
+  "emptyTitle": {
+    "message": "No se encontraron suscripciones."
+  },
+  "emptyHint": {
+    "message": "Abre la página Suscripciones en Gmail y pulsa ⟳."
+  },
+  "unknownSender": {
+    "message": "(remitente sin nombre)"
+  },
+  "overlayTitle": {
+    "message": "Cancelando suscripciones…"
+  },
+  "overlayHint": {
+    "message": "Mantén esta pestaña en primer plano."
+  },
+  "overlayCancel": {
+    "message": "Cancelar"
+  },
+  "overlayCancelling": {
+    "message": "Cancelando…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — suscripción cancelada",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — no apareció el diálogo de confirmación, omitido",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — fila no encontrada, omitido",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Listo — $ok$ correctas, $skipped$ omitidas.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Cancelado — $ok$ dadas de baja.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "No hay nada seleccionado."
+  },
+  "credit": {
+    "message": "Hecho por imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Analiza las listas del gestor de suscripciones de Gmail y cancela las que elijas."
+  },
+  "popupStep1": {
+    "message": "Abre la página Suscripciones en Gmail"
+  },
+  "popupStep2": {
+    "message": "Abre el panel con el botón de abajo"
+  },
+  "popupStep3": {
+    "message": "Marca las que quieras eliminar"
+  },
+  "popupStep4": {
+    "message": "Pulsa Cancelar seleccionadas"
+  },
+  "popupOpen": {
+    "message": "Abrir mis suscripciones"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail se abrió en una pestaña nueva: abre el panel cuando cargue."
+  },
+  "popupFound": {
+    "message": "$count$ suscripciones encontradas. Panel abierto.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "La página no está lista: recarga la pestaña e inténtalo de nuevo."
+  }
+}

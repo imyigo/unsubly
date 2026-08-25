@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Gmail Toplu Abonelik İptali"
+  },
+  "appDesc": {
+    "message": "Gmail e-posta listelerinden tek seferde toplu çıkın. Neyin gideceğini siz seçersiniz; koruduğunuz listelere dokunulmaz."
+  },
+  "launcher": {
+    "message": "Abonelikleri yönet"
+  },
+  "panelTitle": {
+    "message": "Toplu abonelik iptali"
+  },
+  "countLabel": {
+    "message": "$count$ abonelik",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Listeyi yenile"
+  },
+  "close": {
+    "message": "Kapat"
+  },
+  "selectAll": {
+    "message": "Tümünü seç"
+  },
+  "clearSel": {
+    "message": "Temizle"
+  },
+  "delayLabel": {
+    "message": "bekleme"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "koru"
+  },
+  "kept": {
+    "message": "korunuyor"
+  },
+  "keepTitle": {
+    "message": "Bu gönderenden asla çıkma"
+  },
+  "startN": {
+    "message": "Seçilen $count$ abonelikten çık",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Seçilenlerden çık"
+  },
+  "emptyTitle": {
+    "message": "Abonelik bulunamadı."
+  },
+  "emptyHint": {
+    "message": "Gmail'de Abonelikler sayfasını açıp ⟳ düğmesine basın."
+  },
+  "unknownSender": {
+    "message": "(isimsiz gönderen)"
+  },
+  "overlayTitle": {
+    "message": "Abonelikler iptal ediliyor…"
+  },
+  "overlayHint": {
+    "message": "Bu sekmeyi önde bırakın."
+  },
+  "overlayCancel": {
+    "message": "İptal et"
+  },
+  "overlayCancelling": {
+    "message": "İptal ediliyor…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — abonelikten çıkıldı",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — onay penceresi açılmadı, atlandı",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — satır bulunamadı, atlandı",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Bitti — $ok$ başarılı, $skipped$ atlandı.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "İptal edildi — $ok$ abonelikten çıkıldı.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Seçili abonelik yok."
+  },
+  "credit": {
+    "message": "imyigit.com tarafından yapıldı"
+  },
+  "popupIntro": {
+    "message": "Gmail'in abonelik yöneticisindeki listeleri tarar, seçtiklerinizden çıkar."
+  },
+  "popupStep1": {
+    "message": "Gmail'de Abonelikler sayfasını açın"
+  },
+  "popupStep2": {
+    "message": "Aşağıdaki düğmeyle paneli açın"
+  },
+  "popupStep3": {
+    "message": "Çıkmak istediklerinizi işaretleyin"
+  },
+  "popupStep4": {
+    "message": "Seçilenlerden çık düğmesine basın"
+  },
+  "popupOpen": {
+    "message": "Aboneliklerimi aç"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail yeni sekmede açıldı — yüklenince paneli açın."
+  },
+  "popupFound": {
+    "message": "$count$ abonelik bulundu. Panel açık.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "Sayfa hazır değil — sekmeyi yenileyip tekrar deneyin."
+  }
+}

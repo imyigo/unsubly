@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Disiscrizione di massa da Gmail"
+  },
+  "appDesc": {
+    "message": "Annulla l'iscrizione a molte liste Gmail in una volta sola. Scegli tu cosa eliminare; le liste protette restano intatte."
+  },
+  "launcher": {
+    "message": "Gestisci iscrizioni"
+  },
+  "panelTitle": {
+    "message": "Disiscrizione di massa"
+  },
+  "countLabel": {
+    "message": "$count$ iscrizioni",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Aggiorna elenco"
+  },
+  "close": {
+    "message": "Chiudi"
+  },
+  "selectAll": {
+    "message": "Seleziona tutto"
+  },
+  "clearSel": {
+    "message": "Pulisci"
+  },
+  "delayLabel": {
+    "message": "attesa"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "mantieni"
+  },
+  "kept": {
+    "message": "protetta"
+  },
+  "keepTitle": {
+    "message": "Non annullare mai questo mittente"
+  },
+  "startN": {
+    "message": "Annulla le $count$ selezionate",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Annulla le selezionate"
+  },
+  "emptyTitle": {
+    "message": "Nessuna iscrizione trovata."
+  },
+  "emptyHint": {
+    "message": "Apri la pagina Iscrizioni in Gmail e premi ⟳."
+  },
+  "unknownSender": {
+    "message": "(mittente senza nome)"
+  },
+  "overlayTitle": {
+    "message": "Annullamento in corso…"
+  },
+  "overlayHint": {
+    "message": "Tieni questa scheda in primo piano."
+  },
+  "overlayCancel": {
+    "message": "Annulla"
+  },
+  "overlayCancelling": {
+    "message": "Annullamento…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — iscrizione annullata",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — finestra di conferma non aperta, saltato",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — riga non trovata, saltato",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Fatto — $ok$ riuscite, $skipped$ saltate.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Annullato — $ok$ disiscrizioni.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Nessuna selezione."
+  },
+  "credit": {
+    "message": "Realizzato da imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Analizza le liste nel gestore iscrizioni di Gmail e annulla quelle che scegli."
+  },
+  "popupStep1": {
+    "message": "Apri la pagina Iscrizioni in Gmail"
+  },
+  "popupStep2": {
+    "message": "Apri il pannello con il pulsante qui sotto"
+  },
+  "popupStep3": {
+    "message": "Spunta quelle da eliminare"
+  },
+  "popupStep4": {
+    "message": "Premi Annulla le selezionate"
+  },
+  "popupOpen": {
+    "message": "Apri le mie iscrizioni"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail si è aperto in una nuova scheda: apri il pannello al caricamento."
+  },
+  "popupFound": {
+    "message": "$count$ iscrizioni trovate. Pannello aperto.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "La pagina non è pronta: ricarica la scheda e riprova."
+  }
+}

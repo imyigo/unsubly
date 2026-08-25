@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Berhenti Berlangganan Massal"
+  },
+  "appDesc": {
+    "message": "Berhenti berlangganan dari banyak milis Gmail sekaligus. Anda yang memilih apa yang pergi; daftar yang dilindungi tidak disentuh."
+  },
+  "launcher": {
+    "message": "Kelola langganan"
+  },
+  "panelTitle": {
+    "message": "Berhenti massal"
+  },
+  "countLabel": {
+    "message": "$count$ langganan",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Segarkan daftar"
+  },
+  "close": {
+    "message": "Tutup"
+  },
+  "selectAll": {
+    "message": "Pilih semua"
+  },
+  "clearSel": {
+    "message": "Bersihkan"
+  },
+  "delayLabel": {
+    "message": "jeda"
+  },
+  "msUnit": {
+    "message": "md"
+  },
+  "keep": {
+    "message": "simpan"
+  },
+  "kept": {
+    "message": "dilindungi"
+  },
+  "keepTitle": {
+    "message": "Jangan pernah berhenti dari pengirim ini"
+  },
+  "startN": {
+    "message": "Hentikan $count$ terpilih",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Hentikan yang terpilih"
+  },
+  "emptyTitle": {
+    "message": "Tidak ada langganan ditemukan."
+  },
+  "emptyHint": {
+    "message": "Buka halaman Langganan di Gmail lalu tekan ⟳."
+  },
+  "unknownSender": {
+    "message": "(pengirim tanpa nama)"
+  },
+  "overlayTitle": {
+    "message": "Sedang berhenti berlangganan…"
+  },
+  "overlayHint": {
+    "message": "Biarkan tab ini di depan."
+  },
+  "overlayCancel": {
+    "message": "Batal"
+  },
+  "overlayCancelling": {
+    "message": "Membatalkan…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — berhasil berhenti",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — dialog konfirmasi tidak muncul, dilewati",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — baris tidak ditemukan, dilewati",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Selesai — $ok$ berhasil, $skipped$ dilewati.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Dibatalkan — $ok$ dihentikan.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Tidak ada yang dipilih."
+  },
+  "credit": {
+    "message": "Dibuat oleh imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Memindai daftar di pengelola langganan Gmail dan menghentikan yang Anda pilih."
+  },
+  "popupStep1": {
+    "message": "Buka halaman Langganan di Gmail"
+  },
+  "popupStep2": {
+    "message": "Buka panel dengan tombol di bawah"
+  },
+  "popupStep3": {
+    "message": "Centang yang ingin dihapus"
+  },
+  "popupStep4": {
+    "message": "Tekan Hentikan yang terpilih"
+  },
+  "popupOpen": {
+    "message": "Buka langganan saya"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail dibuka di tab baru — buka panel setelah dimuat."
+  },
+  "popupFound": {
+    "message": "$count$ langganan ditemukan. Panel terbuka.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "Halaman belum siap — muat ulang tab dan coba lagi."
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Unsubly</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    width: 300px; margin: 0; padding: 16px;
+    font: 13px/1.5 "Google Sans", Roboto, -apple-system, "Segoe UI", sans-serif;
+    background: #fff; color: #1f1f1f;
+  }
+  h1 { font-size: 15px; font-weight: 500; margin: 0 0 8px; }
+  p { margin: 0 0 12px; color: #5f6368; font-size: 12px; }
+  ol { margin: 0 0 16px; padding-left: 20px; color: #5f6368; font-size: 12px; }
+  li { margin-bottom: 4px; }
+  button {
+    width: 100%; padding: 10px 16px; border: 0; border-radius: 999px;
+    background: #1a73e8; color: #fff; font-size: 13px; font-weight: 500; cursor: pointer;
+    transition: background .15s ease, transform .1s ease;
+  }
+  button:hover { background: #1b66c9; }
+  button:active { transform: scale(.98); }
+  .status { margin-top: 12px; font-size: 11px; color: #5f6368; min-height: 16px; }
+  .credit {
+    display: block; margin-top: 8px; text-align: center; font-size: 10px;
+    color: #80868b; text-decoration: none;
+  }
+  .credit:hover { color: #1a73e8; text-decoration: underline; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #202124; color: #e8eaed; }
+    button { background: #8ab4f8; color: #202124; }
+    .credit:hover { color: #8ab4f8; }
+  }
+</style>
+<h1 data-i18n="panelTitle"></h1>
+<p data-i18n="popupIntro"></p>
+<ol>
+  <li data-i18n="popupStep1"></li>
+  <li data-i18n="popupStep2"></li>
+  <li data-i18n="popupStep3"></li>
+  <li data-i18n="popupStep4"></li>
+</ol>
+<button id="open" data-i18n="popupOpen"></button>
+<div class="status" id="status"></div>
+<a class="credit" href="https://imyigit.com" target="_blank" rel="noopener noreferrer" data-i18n="credit"></a>
+<script src="popup.js"></script>

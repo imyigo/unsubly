@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Massaal uitschrijven in Gmail"
+  },
+  "appDesc": {
+    "message": "Schrijf je in één keer uit voor veel Gmail-mailinglijsten. Jij kiest wat weg mag; beschermde lijsten blijven staan."
+  },
+  "launcher": {
+    "message": "Abonnementen beheren"
+  },
+  "panelTitle": {
+    "message": "Massaal uitschrijven"
+  },
+  "countLabel": {
+    "message": "$count$ abonnementen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Lijst vernieuwen"
+  },
+  "close": {
+    "message": "Sluiten"
+  },
+  "selectAll": {
+    "message": "Alles selecteren"
+  },
+  "clearSel": {
+    "message": "Wissen"
+  },
+  "delayLabel": {
+    "message": "wachttijd"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "behouden"
+  },
+  "kept": {
+    "message": "beschermd"
+  },
+  "keepTitle": {
+    "message": "Deze afzender nooit uitschrijven"
+  },
+  "startN": {
+    "message": "$count$ geselecteerde uitschrijven",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Selectie uitschrijven"
+  },
+  "emptyTitle": {
+    "message": "Geen abonnementen gevonden."
+  },
+  "emptyHint": {
+    "message": "Open de pagina Abonnementen in Gmail en druk op ⟳."
+  },
+  "unknownSender": {
+    "message": "(naamloze afzender)"
+  },
+  "overlayTitle": {
+    "message": "Bezig met uitschrijven…"
+  },
+  "overlayHint": {
+    "message": "Houd dit tabblad op de voorgrond."
+  },
+  "overlayCancel": {
+    "message": "Annuleren"
+  },
+  "overlayCancelling": {
+    "message": "Annuleren…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — uitgeschreven",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — bevestigingsvenster kwam niet, overgeslagen",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — rij niet gevonden, overgeslagen",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Klaar — $ok$ gelukt, $skipped$ overgeslagen.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Geannuleerd — $ok$ uitgeschreven.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Niets geselecteerd."
+  },
+  "credit": {
+    "message": "Gemaakt door imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Scant de lijsten in Gmail's abonnementenbeheer en schrijft je uit voor wat je kiest."
+  },
+  "popupStep1": {
+    "message": "Open de pagina Abonnementen in Gmail"
+  },
+  "popupStep2": {
+    "message": "Open het paneel met de knop hieronder"
+  },
+  "popupStep3": {
+    "message": "Vink aan wat weg mag"
+  },
+  "popupStep4": {
+    "message": "Druk op Selectie uitschrijven"
+  },
+  "popupOpen": {
+    "message": "Mijn abonnementen openen"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail is geopend in een nieuw tabblad — open het paneel zodra het geladen is."
+  },
+  "popupFound": {
+    "message": "$count$ abonnementen gevonden. Paneel is open.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "De pagina is niet klaar — laad het tabblad opnieuw en probeer het nog eens."
+  }
+}

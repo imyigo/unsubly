@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Désabonnement Gmail en masse"
+  },
+  "appDesc": {
+    "message": "Désabonnez-vous de nombreuses listes Gmail d'un coup. Vous choisissez ce qui part ; les listes protégées ne sont jamais touchées."
+  },
+  "launcher": {
+    "message": "Gérer les abonnements"
+  },
+  "panelTitle": {
+    "message": "Désabonnement groupé"
+  },
+  "countLabel": {
+    "message": "$count$ abonnements",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Actualiser la liste"
+  },
+  "close": {
+    "message": "Fermer"
+  },
+  "selectAll": {
+    "message": "Tout sélectionner"
+  },
+  "clearSel": {
+    "message": "Effacer"
+  },
+  "delayLabel": {
+    "message": "délai"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "garder"
+  },
+  "kept": {
+    "message": "protégé"
+  },
+  "keepTitle": {
+    "message": "Ne jamais désabonner cet expéditeur"
+  },
+  "startN": {
+    "message": "Désabonner les $count$ sélectionnés",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Désabonner la sélection"
+  },
+  "emptyTitle": {
+    "message": "Aucun abonnement trouvé."
+  },
+  "emptyHint": {
+    "message": "Ouvrez la page Abonnements dans Gmail, puis appuyez sur ⟳."
+  },
+  "unknownSender": {
+    "message": "(expéditeur sans nom)"
+  },
+  "overlayTitle": {
+    "message": "Désabonnement en cours…"
+  },
+  "overlayHint": {
+    "message": "Gardez cet onglet au premier plan."
+  },
+  "overlayCancel": {
+    "message": "Annuler"
+  },
+  "overlayCancelling": {
+    "message": "Annulation…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — désabonné",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — la fenêtre de confirmation ne s'est pas ouverte, ignoré",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — ligne introuvable, ignoré",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Terminé — $ok$ réussis, $skipped$ ignorés.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Annulé — $ok$ désabonnements effectués.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Aucune sélection."
+  },
+  "credit": {
+    "message": "Réalisé par imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Analyse les listes du gestionnaire d'abonnements Gmail et vous désabonne de celles que vous choisissez."
+  },
+  "popupStep1": {
+    "message": "Ouvrez la page Abonnements dans Gmail"
+  },
+  "popupStep2": {
+    "message": "Ouvrez le panneau avec le bouton ci-dessous"
+  },
+  "popupStep3": {
+    "message": "Cochez ce que vous voulez supprimer"
+  },
+  "popupStep4": {
+    "message": "Appuyez sur Désabonner la sélection"
+  },
+  "popupOpen": {
+    "message": "Ouvrir mes abonnements"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail s'est ouvert dans un nouvel onglet — ouvrez le panneau une fois chargé."
+  },
+  "popupFound": {
+    "message": "$count$ abonnements trouvés. Panneau ouvert.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "La page n'est pas prête — rechargez l'onglet et réessayez."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — Gmail-Abos sammelweise abbestellen"
+  },
+  "appDesc": {
+    "message": "Bestellen Sie viele Gmail-Verteiler auf einmal ab. Sie wählen, was verschwindet; geschützte Listen bleiben unberührt."
+  },
+  "launcher": {
+    "message": "Abos verwalten"
+  },
+  "panelTitle": {
+    "message": "Sammel-Abmeldung"
+  },
+  "countLabel": {
+    "message": "$count$ Abos",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Liste aktualisieren"
+  },
+  "close": {
+    "message": "Schließen"
+  },
+  "selectAll": {
+    "message": "Alle auswählen"
+  },
+  "clearSel": {
+    "message": "Leeren"
+  },
+  "delayLabel": {
+    "message": "Pause"
+  },
+  "msUnit": {
+    "message": "ms"
+  },
+  "keep": {
+    "message": "behalten"
+  },
+  "kept": {
+    "message": "geschützt"
+  },
+  "keepTitle": {
+    "message": "Diesen Absender nie abbestellen"
+  },
+  "startN": {
+    "message": "$count$ ausgewählte abbestellen",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Ausgewählte abbestellen"
+  },
+  "emptyTitle": {
+    "message": "Keine Abos gefunden."
+  },
+  "emptyHint": {
+    "message": "Öffnen Sie in Gmail die Seite „Abos“ und drücken Sie ⟳."
+  },
+  "unknownSender": {
+    "message": "(unbenannter Absender)"
+  },
+  "overlayTitle": {
+    "message": "Wird abbestellt…"
+  },
+  "overlayHint": {
+    "message": "Lassen Sie diesen Tab im Vordergrund."
+  },
+  "overlayCancel": {
+    "message": "Abbrechen"
+  },
+  "overlayCancelling": {
+    "message": "Wird abgebrochen…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — abbestellt",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — Bestätigungsdialog kam nicht, übersprungen",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — Zeile nicht gefunden, übersprungen",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Fertig — $ok$ erfolgreich, $skipped$ übersprungen.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Abgebrochen — $ok$ abbestellt.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Nichts ausgewählt."
+  },
+  "credit": {
+    "message": "Erstellt von imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Liest die Listen aus der Gmail-Aboverwaltung und meldet Sie von den ausgewählten ab."
+  },
+  "popupStep1": {
+    "message": "Öffnen Sie in Gmail die Seite „Abos“"
+  },
+  "popupStep2": {
+    "message": "Öffnen Sie das Panel mit der Schaltfläche unten"
+  },
+  "popupStep3": {
+    "message": "Haken Sie an, was weg soll"
+  },
+  "popupStep4": {
+    "message": "Auf „Ausgewählte abbestellen“ klicken"
+  },
+  "popupOpen": {
+    "message": "Meine Abos öffnen"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail wurde in einem neuen Tab geöffnet — Panel nach dem Laden öffnen."
+  },
+  "popupFound": {
+    "message": "$count$ Abos gefunden. Panel ist offen.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "Die Seite ist nicht bereit — Tab neu laden und erneut versuchen."
+  }
+}

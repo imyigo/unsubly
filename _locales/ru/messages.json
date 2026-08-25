@@ -1,0 +1,162 @@
+{
+  "appName": {
+    "message": "Unsubly — массовая отписка от рассылок Gmail"
+  },
+  "appDesc": {
+    "message": "Отпишитесь сразу от множества рассылок Gmail. Вы выбираете, что удалить; защищённые списки остаются нетронутыми."
+  },
+  "launcher": {
+    "message": "Управление подписками"
+  },
+  "panelTitle": {
+    "message": "Массовая отписка"
+  },
+  "countLabel": {
+    "message": "Подписок: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "refresh": {
+    "message": "Обновить список"
+  },
+  "close": {
+    "message": "Закрыть"
+  },
+  "selectAll": {
+    "message": "Выбрать все"
+  },
+  "clearSel": {
+    "message": "Очистить"
+  },
+  "delayLabel": {
+    "message": "пауза"
+  },
+  "msUnit": {
+    "message": "мс"
+  },
+  "keep": {
+    "message": "оставить"
+  },
+  "kept": {
+    "message": "защищено"
+  },
+  "keepTitle": {
+    "message": "Никогда не отписываться от этого отправителя"
+  },
+  "startN": {
+    "message": "Отписаться от выбранных ($count$)",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "startEmpty": {
+    "message": "Отписаться от выбранных"
+  },
+  "emptyTitle": {
+    "message": "Подписки не найдены."
+  },
+  "emptyHint": {
+    "message": "Откройте в Gmail страницу «Подписки» и нажмите ⟳."
+  },
+  "unknownSender": {
+    "message": "(отправитель без имени)"
+  },
+  "overlayTitle": {
+    "message": "Отписываемся…"
+  },
+  "overlayHint": {
+    "message": "Держите эту вкладку активной."
+  },
+  "overlayCancel": {
+    "message": "Отмена"
+  },
+  "overlayCancelling": {
+    "message": "Отменяем…"
+  },
+  "logUnsubscribed": {
+    "message": "$sender$ — отписка выполнена",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoDialog": {
+    "message": "$sender$ — окно подтверждения не появилось, пропущено",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logRowMissing": {
+    "message": "$sender$ — строка не найдена, пропущено",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummary": {
+    "message": "Готово — успешно: $ok$, пропущено: $skipped$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "skipped": {
+        "content": "$2"
+      }
+    }
+  },
+  "logCancelled": {
+    "message": "Отменено — отписок: $ok$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      }
+    }
+  },
+  "logNoSelection": {
+    "message": "Ничего не выбрано."
+  },
+  "credit": {
+    "message": "Сделано imyigit.com"
+  },
+  "popupIntro": {
+    "message": "Сканирует списки в менеджере подписок Gmail и отписывает вас от выбранных."
+  },
+  "popupStep1": {
+    "message": "Откройте в Gmail страницу «Подписки»"
+  },
+  "popupStep2": {
+    "message": "Откройте панель кнопкой ниже"
+  },
+  "popupStep3": {
+    "message": "Отметьте те, что нужно убрать"
+  },
+  "popupStep4": {
+    "message": "Нажмите «Отписаться от выбранных»"
+  },
+  "popupOpen": {
+    "message": "Открыть мои подписки"
+  },
+  "popupOpenedNew": {
+    "message": "Gmail открыт в новой вкладке — откройте панель после загрузки."
+  },
+  "popupFound": {
+    "message": "Найдено подписок: $count$. Панель открыта.",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "popupNotReady": {
+    "message": "Страница не готова — перезагрузите вкладку и попробуйте снова."
+  }
+}
