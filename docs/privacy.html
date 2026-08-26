@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Unsubly</title>
+<meta name="description" content="Unsubly collects no data. No account, no server, no analytics. The only thing stored is your protected-sender list, and it stays in your browser.">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrap doc">
+  <a class="back" href="index.html">← Unsubly</a>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Unsubly — Bulk Unsubscribe for Gmail · Last updated 26 August 2026</p>
+
+  <p>Unsubly does not collect, transmit, or sell any data. There is no account, no server, and no
+  analytics. Everything the extension does happens inside your own browser, on the Gmail tab you
+  already have open.</p>
+
+  <h2>What the extension can access</h2>
+  <p>Unsubly runs only on <code>https://mail.google.com/*</code>, and only on Gmail's
+  <strong>Subscriptions</strong> view. There it reads the sender names, sender addresses and
+  message counts that Gmail has already drawn on the page, so it can show you a list to pick from.
+  That reading happens in page memory and is never sent anywhere.</p>
+
+  <h2>What is stored</h2>
+  <p>Three small values, in Chrome's local extension storage
+  (<code>chrome.storage.local</code>):</p>
+  <ul>
+    <li><strong>Your protected-sender list</strong> — the addresses you marked with <em>keep</em>,
+      so they stay locked out of every future run.</li>
+    <li><strong>Your chosen interface language.</strong></li>
+    <li><strong>What should happen when Gmail cannot unsubscribe from a sender</strong> — skip it,
+      block the sender, or open the sender's own site.</li>
+  </ul>
+  <p>These stay on your device. They are not synced to any server by Unsubly. If you have Chrome
+  profile sync enabled, Chrome may replicate local extension data across your own devices under
+  Google's terms; Unsubly neither requests nor controls that. Removing the extension deletes the
+  data.</p>
+
+  <h2>What is not stored</h2>
+  <p>Message contents, subjects, attachments, your email address, your Google account details,
+  browsing history, and anything at all about senders you did not explicitly protect — none of it
+  is stored, logged, or transmitted.</p>
+
+  <h2>Permissions and why</h2>
+  <ul>
+    <li><code>storage</code> — to remember the three values listed above.</li>
+    <li>Host access to <code>https://mail.google.com/*</code> — to draw the panel on the
+      Subscriptions page and press Gmail's own unsubscribe buttons for you.</li>
+  </ul>
+  <p>No other permissions are requested. The extension loads no remote code and makes no network
+  requests of its own. It does not use the Gmail API and never touches your Google account
+  credentials — it only operates controls Gmail already shows, inside your existing session, and
+  only for senders you explicitly selected.</p>
+
+  <h2>Blocking a sender</h2>
+  <p>If you choose the <em>block sender</em> option, Unsubly presses Gmail's own “Block sender”
+  control for you. The block is created and held by Gmail, not by Unsubly; the extension does not
+  create filters or rules of its own, and stores nothing about it.</p>
+
+  <h2>Third parties</h2>
+  <p>There are none. No data is shared with anyone, because none is gathered.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy ever changes, the updated version will be published on this page with a new
+  date at the top.</p>
+
+  <h2>Contact</h2>
+  <p><a href="https://imyigit.com">imyigit.com</a></p>
+</div>
+
+<footer>
+  <a href="index.html">Unsubly</a>
+  <a href="https://github.com/imyigo/unsubly">GitHub</a>
+  <a href="https://imyigit.com">imyigit.com</a>
+  <p>MIT licensed.</p>
+</footer>
+
+</body>
+</html>

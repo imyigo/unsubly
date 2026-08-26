@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unsubly — Bulk Unsubscribe for Gmail</title>
+<meta name="description" content="Unsubscribe from many Gmail mailing lists at once. You pick what goes; the lists you keep are never touched. No account, no server, no data collection.">
+<meta property="og:title" content="Unsubly — Bulk Unsubscribe for Gmail">
+<meta property="og:description" content="Gmail unsubscribes one sender at a time. Unsubly does the whole list in one pass.">
+<meta property="og:image" content="img/01-bulk-unsubscribe.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap">
+    <img class="logo" src="img/icon.png" alt="Unsubly">
+    <h1>Unsubly</h1>
+    <p class="tag">Gmail unsubscribes one sender at a time. Unsubly does the whole list in one pass —
+      you tick the boxes, the lists you keep are never touched.</p>
+    <div class="badges">
+      <span class="badge">12 languages</span>
+      <span class="badge">No data collected</span>
+      <span class="badge">Free &amp; open source</span>
+    </div>
+    <div class="cta">
+      <!-- Mağazada yayına girince buraya Web Store bağlantısını koyun. -->
+      <a class="btn primary" href="#install">Install</a>
+      <a class="btn ghost" href="https://github.com/imyigo/unsubly">Source on GitHub</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <section>
+    <h2>What it does</h2>
+    <p class="lede">Gmail's subscription manager handles one sender per interaction: open the row,
+      press unsubscribe, confirm, wait, repeat. Forty newsletters means forty rounds of that.</p>
+    <div class="shots">
+      <div class="shot">
+        <img src="img/01-bulk-unsubscribe.png" alt="The Unsubly panel open on Gmail's Subscriptions page with several senders ticked">
+        <p>Open Gmail's Subscriptions page, press <strong>Manage subscriptions</strong>, tick what
+          you want gone, and press the button once.</p>
+      </div>
+      <div class="shot">
+        <img src="img/03-protected-senders.png" alt="Two senders marked as protected, greyed out and locked">
+        <p>Press <strong>keep</strong> on a sender and it is locked out of every future run —
+          permanently, and by email address, so it holds even if the sender renames itself.</p>
+      </div>
+      <div class="shot">
+        <img src="img/04-progress-and-cancel.png" alt="Progress screen showing 25 of 38 done with a cancel button">
+        <p>One calm progress screen instead of forty dialogs. <strong>Cancel</strong> stops within
+          a second and leaves nothing half-finished.</p>
+      </div>
+      <div class="shot">
+        <img src="img/05-multilingual-private.png" alt="The panel in Turkish">
+        <p>Twelve languages, and a picker if you would rather not follow the browser. It reads
+          Gmail's own buttons in all twelve too, so a mismatch does not break it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Built to be careful</h2>
+    <p class="lede">Unsubscribing cannot be undone, so the design leans on the cautious side.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Honest reporting</h3>
+        <p>A sender counts as unsubscribed only once its confirmation actually completes. Anything
+          uncertain is reported as skipped, never quietly counted as done.</p>
+      </div>
+      <div class="card">
+        <h3>No guessing at buttons</h3>
+        <p>Controls are matched by label and role, never by position on the page. If nothing
+          matches, the row is skipped instead of pressing something unknown.</p>
+      </div>
+      <div class="card">
+        <h3>Protection that holds</h3>
+        <p>The keep list is checked again immediately before every single click, not just when you
+          press start.</p>
+      </div>
+      <div class="card">
+        <h3>A plan for the stubborn ones</h3>
+        <p>Some senders offer no one-click unsubscribe. Choose once what happens to those: skip
+          them, block the sender, or open their own unsubscribe page.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>Install</h2>
+    <p class="lede">The Chrome Web Store listing is on its way. Until then you can load it
+      yourself — it is a plain Manifest V3 extension with no build step.</p>
+    <ol class="steps">
+      <li>Download the latest <code>unsubly-v*.zip</code> from the repository, or clone it.</li>
+      <li>Open <strong>chrome://extensions</strong> and turn on <strong>Developer mode</strong>.</li>
+      <li>Press <strong>Load unpacked</strong> and select the folder.</li>
+      <li>Open Gmail's Subscriptions page at <code>mail.google.com/mail/u/0/#sub</code>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p class="lede">No account, no sign-in, no server, no analytics, and no network requests of any
+      kind. The only thing stored is the list of senders you protected, and it stays in your
+      browser. The extension asks for one permission — <code>storage</code> — plus access to
+      <code>mail.google.com</code>, where the feature lives.</p>
+    <p><a href="privacy.html">Read the full privacy policy →</a></p>
+  </section>
+
+</div>
+
+<footer>
+  <a href="privacy.html">Privacy</a>
+  <a href="https://github.com/imyigo/unsubly">GitHub</a>
+  <a href="https://imyigit.com">imyigit.com</a>
+  <p>MIT licensed.</p>
+</footer>
+
+</body>
+</html>
