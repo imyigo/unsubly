@@ -20,6 +20,14 @@
   button:hover { background: #1b66c9; }
   button:active { transform: scale(.98); }
   .status { margin-top: 12px; font-size: 11px; color: #5f6368; min-height: 16px; }
+  .row {
+    display: flex; align-items: center; gap: 6px; margin-top: 14px;
+    padding-top: 12px; border-top: 1px solid #e8eaed; font-size: 11px; color: #5f6368;
+  }
+  .row select {
+    flex: 1; padding: 4px 6px; border: 1px solid #dadce0; border-radius: 8px;
+    font-size: 11px; font-family: inherit; color: #1f1f1f; background: #fff;
+  }
   .credit {
     display: block; margin-top: 8px; text-align: center; font-size: 10px;
     color: #80868b; text-decoration: none;
@@ -28,6 +36,8 @@
   @media (prefers-color-scheme: dark) {
     body { background: #202124; color: #e8eaed; }
     button { background: #8ab4f8; color: #202124; }
+    .row { border-color: #3c4043; }
+    .row select { background: #202124; border-color: #5f6368; color: #e8eaed; }
     .credit:hover { color: #8ab4f8; }
   }
 </style>
@@ -41,5 +51,9 @@
 </ol>
 <button id="open" data-i18n="popupOpen"></button>
 <div class="status" id="status"></div>
+<div class="row">
+  <span data-i18n="langLabel"></span>
+  <select id="lang"></select>
+</div>
 <a class="credit" href="https://imyigit.com" target="_blank" rel="noopener noreferrer" data-i18n="credit"></a>
 <script src="popup.js"></script>

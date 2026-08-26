@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "si la désinscription échoue"
+  },
+  "fallbackSkip": {
+    "message": "ignorer"
+  },
+  "fallbackBlock": {
+    "message": "bloquer l'expéditeur"
+  },
+  "fallbackSite": {
+    "message": "ouvrir le site de l'expéditeur"
+  },
+  "fallbackHint": {
+    "message": "Certains expéditeurs ne proposent pas de désinscription en un clic. Choisissez ce que fait Unsubly quand Gmail propose plutôt de bloquer l'expéditeur ou d'ouvrir son site."
+  },
+  "langLabel": {
+    "message": "langue"
+  },
+  "langAuto": {
+    "message": "Automatique (navigateur)"
+  },
   "keep": {
     "message": "garder"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — confirmation non aboutie, ignoré",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Une boîte de confirmation est encore ouverte — fermez-la et relancez."
+  },
+  "logBlocked": {
+    "message": "$sender$ — pas de désinscription en un clic, expéditeur bloqué",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — pas de désinscription en un clic, site de l'expéditeur ouvert",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail ne peut pas vous désinscrire de celle-ci, ignoré",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Terminé — $ok$ désinscriptions, $blocked$ bloqués, $opened$ renvoyés vers le site, $skipped$ ignorés.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

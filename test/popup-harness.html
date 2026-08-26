@@ -1,0 +1,57 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Unsubly popup preview</title>
+<style>
+  body { margin: 0; padding: 24px; font: 13px system-ui, sans-serif; background: #dfe3e8; display: flex; gap: 24px; }
+  .frame { box-shadow: 0 8px 28px rgba(0,0,0,.25); border-radius: 8px; overflow: hidden; height: 380px; }
+  iframe { width: 332px; height: 380px; border: 0; display: block; }
+</style>
+<div class="frame"><iframe id="light"></iframe></div>
+<div class="frame"><iframe id="dark"></iframe></div>
+
+<script>
+/* Gerçek popup.html + popup.js dosyalarını, chrome.* taklidiyle bir iframe'de
+ * çizer; body'ye yazılmış stiller de böylece gerçekteki gibi uygulanır.
+ * Amaç göz kontrolü: yerleşim ve dil seçici doğru duruyor mu. */
+(async () => {
+  const en = await (await fetch('../locales/en.json')).json();
+  const raw = await (await fetch('../popup.html')).text();
+
+  const stub = `<script>
+    (() => {
+      const EN = ${JSON.stringify(en)};
+      const store = {};
+      window.chrome = {
+        i18n: {
+          getUILanguage: () => 'en',
+          getMessage: (k, subs) =>
+            (EN[k] || '').replace(/\\$(\\d+)/g, (_, i) => String((subs || [])[i - 1] ?? '')),
+        },
+        storage: { local: {
+          get: (q) => {
+            const keys = typeof q === 'string' ? [q] : Array.isArray(q) ? q : Object.keys(q || store);
+            const out = {}; for (const k of keys) out[k] = store[k]; return Promise.resolve(out);
+          },
+          set: (o) => { Object.assign(store, o); return Promise.resolve(); },
+        } },
+        runtime: { id: 'preview', getURL: (p) => '../' + p },
+        tabs: {
+          query: () => Promise.resolve([{ id: 1, url: 'https://mail.google.com/mail/u/0/#sub' }]),
+          create: () => Promise.resolve(),
+          update: () => Promise.resolve(),
+          sendMessage: () => Promise.resolve({ ok: true, count: 14 }),
+        },
+      };
+    })();
+  <\/script>`;
+
+  // Kaynak dosyaya dokunmadan: betik yolunu iframe'e göre düzelt, taklidi öne al.
+  const doc = raw
+    .replace('src="popup.js"', 'src="../popup.js"')
+    .replace('<meta charset="utf-8">', '<meta charset="utf-8">' + stub);
+
+  document.getElementById('light').srcdoc = doc;
+  document.getElementById('dark').srcdoc =
+    doc.replace('<meta charset="utf-8">', '<meta charset="utf-8"><style>:root{color-scheme:dark}</style>');
+})();
+</script>

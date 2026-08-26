@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "if it can't unsubscribe"
+  },
+  "fallbackSkip": {
+    "message": "skip"
+  },
+  "fallbackBlock": {
+    "message": "block sender"
+  },
+  "fallbackSite": {
+    "message": "open sender's site"
+  },
+  "fallbackHint": {
+    "message": "Some senders don't offer one-click unsubscribe. Choose what Unsubly does when Gmail offers to block the sender or open its website instead."
+  },
+  "langLabel": {
+    "message": "language"
+  },
+  "langAuto": {
+    "message": "Automatic (browser)"
+  },
   "keep": {
     "message": "keep"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — could not confirm, skipped",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "A confirmation dialog is still open — close it and start again."
+  },
+  "logBlocked": {
+    "message": "$sender$ — no one-click unsubscribe, sender blocked",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — no one-click unsubscribe, sender's site opened",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail can't unsubscribe from this one, skipped",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Done — $ok$ unsubscribed, $blocked$ blocked, $opened$ sent to sender's site, $skipped$ skipped.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

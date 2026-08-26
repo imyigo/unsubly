@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "se non riesce ad annullare"
+  },
+  "fallbackSkip": {
+    "message": "salta"
+  },
+  "fallbackBlock": {
+    "message": "blocca mittente"
+  },
+  "fallbackSite": {
+    "message": "apri il sito del mittente"
+  },
+  "fallbackHint": {
+    "message": "Alcuni mittenti non permettono l'annullamento con un clic. Scegli cosa fa Unsubly quando Gmail propone invece di bloccare il mittente o aprire il suo sito."
+  },
+  "langLabel": {
+    "message": "lingua"
+  },
+  "langAuto": {
+    "message": "Automatica (browser)"
+  },
   "keep": {
     "message": "mantieni"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — conferma non completata, saltato",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Una finestra di conferma è ancora aperta: chiudila e riprova."
+  },
+  "logBlocked": {
+    "message": "$sender$ — nessun annullamento con un clic, mittente bloccato",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — nessun annullamento con un clic, sito del mittente aperto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail non può annullare questa iscrizione, saltato",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Fatto — $ok$ annullate, $blocked$ bloccati, $opened$ inviati al sito, $skipped$ saltati.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

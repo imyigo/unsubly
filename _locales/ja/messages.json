@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ミリ秒"
   },
+  "fallbackLabel": {
+    "message": "解除できない場合"
+  },
+  "fallbackSkip": {
+    "message": "スキップ"
+  },
+  "fallbackBlock": {
+    "message": "送信者をブロック"
+  },
+  "fallbackSite": {
+    "message": "送信者のサイトを開く"
+  },
+  "fallbackHint": {
+    "message": "ワンクリックでの登録解除に対応していない送信者があります。Gmail が代わりに送信者のブロックやサイトを開くことを提案したときの動作を選びます。"
+  },
+  "langLabel": {
+    "message": "言語"
+  },
+  "langAuto": {
+    "message": "自動（ブラウザ）"
+  },
   "keep": {
     "message": "残す"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — 確認が完了しませんでした。スキップしました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "確認ダイアログが開いたままです。閉じてからもう一度実行してください。"
+  },
+  "logBlocked": {
+    "message": "$sender$ — ワンクリック解除に非対応のため、送信者をブロックしました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — ワンクリック解除に非対応のため、送信者のサイトを開きました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail ではこの配信を解除できません。スキップしました",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "完了 — 解除 $ok$ 件、ブロック $blocked$ 件、サイトを開いた $opened$ 件、スキップ $skipped$ 件。",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

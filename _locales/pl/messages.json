@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "gdy nie da się wypisać"
+  },
+  "fallbackSkip": {
+    "message": "pomiń"
+  },
+  "fallbackBlock": {
+    "message": "zablokuj nadawcę"
+  },
+  "fallbackSite": {
+    "message": "otwórz witrynę nadawcy"
+  },
+  "fallbackHint": {
+    "message": "Niektórzy nadawcy nie oferują wypisania jednym kliknięciem. Wybierz, co robi Unsubly, gdy Gmail proponuje zamiast tego zablokować nadawcę lub otworzyć jego witrynę."
+  },
+  "langLabel": {
+    "message": "język"
+  },
+  "langAuto": {
+    "message": "Automatycznie (przeglądarka)"
+  },
   "keep": {
     "message": "zachowaj"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — potwierdzenie nieukończone, pominięto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Okno potwierdzenia jest wciąż otwarte — zamknij je i zacznij ponownie."
+  },
+  "logBlocked": {
+    "message": "$sender$ — brak wypisania jednym kliknięciem, nadawca zablokowany",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — brak wypisania jednym kliknięciem, otwarto witrynę nadawcy",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail nie może wypisać z tej listy, pominięto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Gotowe — $ok$ wypisano, $blocked$ zablokowano, $opened$ skierowano do witryny, $skipped$ pominięto.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

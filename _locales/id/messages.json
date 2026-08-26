@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "md"
   },
+  "fallbackLabel": {
+    "message": "jika tidak bisa berhenti"
+  },
+  "fallbackSkip": {
+    "message": "lewati"
+  },
+  "fallbackBlock": {
+    "message": "blokir pengirim"
+  },
+  "fallbackSite": {
+    "message": "buka situs pengirim"
+  },
+  "fallbackHint": {
+    "message": "Beberapa pengirim tidak menyediakan berhenti berlangganan sekali klik. Pilih tindakan Unsubly saat Gmail justru menawarkan memblokir pengirim atau membuka situsnya."
+  },
+  "langLabel": {
+    "message": "bahasa"
+  },
+  "langAuto": {
+    "message": "Otomatis (peramban)"
+  },
   "keep": {
     "message": "simpan"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — konfirmasi tidak selesai, dilewati",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Dialog konfirmasi masih terbuka — tutup lalu mulai lagi."
+  },
+  "logBlocked": {
+    "message": "$sender$ — tanpa berhenti sekali klik, pengirim diblokir",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — tanpa berhenti sekali klik, situs pengirim dibuka",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail tidak bisa menghentikan langganan ini, dilewati",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Selesai — $ok$ berhenti, $blocked$ diblokir, $opened$ diarahkan ke situs, $skipped$ dilewati.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

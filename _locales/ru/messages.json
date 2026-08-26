@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "мс"
   },
+  "fallbackLabel": {
+    "message": "если отписка недоступна"
+  },
+  "fallbackSkip": {
+    "message": "пропустить"
+  },
+  "fallbackBlock": {
+    "message": "заблокировать отправителя"
+  },
+  "fallbackSite": {
+    "message": "открыть сайт отправителя"
+  },
+  "fallbackHint": {
+    "message": "Некоторые отправители не поддерживают отписку в один клик. Выберите, что Unsubly сделает, когда Gmail предложит заблокировать отправителя или открыть его сайт."
+  },
+  "langLabel": {
+    "message": "язык"
+  },
+  "langAuto": {
+    "message": "Автоматически (браузер)"
+  },
   "keep": {
     "message": "оставить"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — подтверждение не завершено, пропущено",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Окно подтверждения всё ещё открыто — закройте его и запустите снова."
+  },
+  "logBlocked": {
+    "message": "$sender$ — отписка в один клик недоступна, отправитель заблокирован",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — отписка в один клик недоступна, открыт сайт отправителя",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail не может отписать от этой рассылки, пропущено",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Готово — отписано: $ok$, заблокировано: $blocked$, отправлено на сайт: $opened$, пропущено: $skipped$.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

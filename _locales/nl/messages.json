@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "als uitschrijven niet lukt"
+  },
+  "fallbackSkip": {
+    "message": "overslaan"
+  },
+  "fallbackBlock": {
+    "message": "afzender blokkeren"
+  },
+  "fallbackSite": {
+    "message": "site van afzender openen"
+  },
+  "fallbackHint": {
+    "message": "Sommige afzenders bieden geen uitschrijven met één klik. Kies wat Unsubly doet als Gmail in plaats daarvan aanbiedt de afzender te blokkeren of diens website te openen."
+  },
+  "langLabel": {
+    "message": "taal"
+  },
+  "langAuto": {
+    "message": "Automatisch (browser)"
+  },
   "keep": {
     "message": "behouden"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — bevestiging niet voltooid, overgeslagen",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Er staat nog een bevestigingsvenster open — sluit het en start opnieuw."
+  },
+  "logBlocked": {
+    "message": "$sender$ — geen uitschrijven met één klik, afzender geblokkeerd",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — geen uitschrijven met één klik, site van afzender geopend",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail kan hier niet uitschrijven, overgeslagen",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Klaar — $ok$ uitgeschreven, $blocked$ geblokkeerd, $opened$ naar de site gestuurd, $skipped$ overgeslagen.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

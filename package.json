@@ -1,0 +1,14 @@
+{
+  "name": "unsubly",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Unsubly — bulk unsubscribe for Gmail (Chrome extension, MV3)",
+  "homepage": "https://imyigit.com",
+  "license": "MIT",
+  "scripts": {
+    "locales": "node tools/build-locales.js",
+    "check": "node tools/check.js",
+    "test": "node tools/check.js && node test/run.js",
+    "zip": "npm test && node tools/pack.js"
+  }
+}

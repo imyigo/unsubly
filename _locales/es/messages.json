@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "si no puede darse de baja"
+  },
+  "fallbackSkip": {
+    "message": "omitir"
+  },
+  "fallbackBlock": {
+    "message": "bloquear remitente"
+  },
+  "fallbackSite": {
+    "message": "abrir el sitio del remitente"
+  },
+  "fallbackHint": {
+    "message": "Algunos remitentes no permiten darse de baja con un clic. Elige qué hace Unsubly cuando Gmail ofrece bloquear al remitente o abrir su sitio web."
+  },
+  "langLabel": {
+    "message": "idioma"
+  },
+  "langAuto": {
+    "message": "Automático (navegador)"
+  },
   "keep": {
     "message": "conservar"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — no se pudo confirmar, omitido",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Hay un diálogo de confirmación abierto: ciérralo y vuelve a empezar."
+  },
+  "logBlocked": {
+    "message": "$sender$ — sin baja de un clic, remitente bloqueado",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — sin baja de un clic, sitio del remitente abierto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail no puede darte de baja de este, omitido",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Listo — $ok$ dados de baja, $blocked$ bloqueados, $opened$ enviados al sitio, $skipped$ omitidos.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

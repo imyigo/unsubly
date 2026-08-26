@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "default_locale": "en",
   "name": "__MSG_appName__",
-  "version": "1.1.0",
+  "version": "1.4.0",
   "description": "__MSG_appDesc__",
   "permissions": [
     "storage"
@@ -37,5 +37,16 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "homepage_url": "https://imyigit.com"
+  "homepage_url": "https://imyigit.com",
+  "minimum_chrome_version": "105",
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "locales/*.json"
+      ],
+      "matches": [
+        "https://mail.google.com/*"
+      ]
+    }
+  ]
 }

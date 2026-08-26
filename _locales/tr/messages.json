@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "çıkılamazsa"
+  },
+  "fallbackSkip": {
+    "message": "atla"
+  },
+  "fallbackBlock": {
+    "message": "göndereni engelle"
+  },
+  "fallbackSite": {
+    "message": "gönderenin sitesini aç"
+  },
+  "fallbackHint": {
+    "message": "Bazı gönderenler tek tıkla abonelikten çıkmaya izin vermez. Gmail bunun yerine göndereni engellemeyi ya da sitesini açmayı önerdiğinde ne yapılacağını seçin."
+  },
+  "langLabel": {
+    "message": "dil"
+  },
+  "langAuto": {
+    "message": "Otomatik (tarayıcı)"
+  },
   "keep": {
     "message": "koru"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — onay tamamlanmadı, atlandı",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Açık bir onay penceresi var — kapatıp yeniden başlatın."
+  },
+  "logBlocked": {
+    "message": "$sender$ — tek tıkla çıkış yok, gönderen engellendi",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — tek tıkla çıkış yok, gönderenin sitesi açıldı",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — Gmail bu listeden çıkamıyor, atlandı",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Bitti — $ok$ çıkıldı, $blocked$ engellendi, $opened$ siteye yönlendirildi, $skipped$ atlandı.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },

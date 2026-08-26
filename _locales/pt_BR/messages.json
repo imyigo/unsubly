@@ -37,6 +37,27 @@
   "msUnit": {
     "message": "ms"
   },
+  "fallbackLabel": {
+    "message": "se não conseguir cancelar"
+  },
+  "fallbackSkip": {
+    "message": "pular"
+  },
+  "fallbackBlock": {
+    "message": "bloquear remetente"
+  },
+  "fallbackSite": {
+    "message": "abrir o site do remetente"
+  },
+  "fallbackHint": {
+    "message": "Alguns remetentes não oferecem cancelamento com um clique. Escolha o que o Unsubly faz quando o Gmail oferece bloquear o remetente ou abrir o site dele."
+  },
+  "langLabel": {
+    "message": "idioma"
+  },
+  "langAuto": {
+    "message": "Automático (navegador)"
+  },
   "keep": {
     "message": "manter"
   },
@@ -91,6 +112,58 @@
     "placeholders": {
       "sender": {
         "content": "$1"
+      }
+    }
+  },
+  "logNotConfirmed": {
+    "message": "$sender$ — confirmação não concluída, ignorado",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logStrayDialog": {
+    "message": "Uma caixa de confirmação ainda está aberta — feche-a e comece de novo."
+  },
+  "logBlocked": {
+    "message": "$sender$ — sem cancelamento com um clique, remetente bloqueado",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSiteOpened": {
+    "message": "$sender$ — sem cancelamento com um clique, site do remetente aberto",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logCantUnsub": {
+    "message": "$sender$ — o Gmail não consegue cancelar esta, ignorado",
+    "placeholders": {
+      "sender": {
+        "content": "$1"
+      }
+    }
+  },
+  "logSummaryAlt": {
+    "message": "Concluído — $ok$ cancelados, $blocked$ bloqueados, $opened$ enviados ao site, $skipped$ ignorados.",
+    "placeholders": {
+      "ok": {
+        "content": "$1"
+      },
+      "blocked": {
+        "content": "$2"
+      },
+      "opened": {
+        "content": "$3"
+      },
+      "skipped": {
+        "content": "$4"
       }
     }
   },
